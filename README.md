@@ -20,7 +20,8 @@ python monitor.py
 ```
 
 ## 📸 Screenshots
-(Add your screenshots here)
+<img width="745" height="408" alt="image" src="https://github.com/user-attachments/assets/c5c6fb00-37d6-4dcd-bde3-b3c8ea1e78a5" />
+
 
 ## 👨‍💻 Author
 Your Name
